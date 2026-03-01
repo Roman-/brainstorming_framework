@@ -1,6 +1,6 @@
-# Brainstorming Techniques
+# How to solve any problem
 
-A toolkit of techniques to generate solutions to any problem.
+A toolkit of brainstorming techniques to generate as many creative solutions as you have patience for.
 
 **How to use:** Pick a technique, apply it to your problem, capture every idea without filtering. Judge later.
 
